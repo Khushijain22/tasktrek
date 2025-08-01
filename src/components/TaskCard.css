@@ -1,0 +1,24 @@
+.task_card {
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin: 10px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.task_text {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.task_card_bottom_line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.task_delete .delete_icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}

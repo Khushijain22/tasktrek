@@ -1,0 +1,10 @@
+.app {
+  padding: 20px;
+}
+
+.app_main {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-top: 20px;
+}
